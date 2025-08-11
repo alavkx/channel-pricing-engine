@@ -1,0 +1,4 @@
+partner,name,score,met_requirements,credit_percent,marketing_fund_percent
+RSL-LOW,Reseller Low,25,no,0.00,0.00
+RSL-MID,Reseller Mid,54,yes,0.00,2.00
+RSL-TOP,Reseller Top,90,yes,3.00,2.00
